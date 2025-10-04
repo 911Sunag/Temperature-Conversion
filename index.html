@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Conversion Between Celsius and Kelvin
+     Conversion Between Fahrenheit and Kelvin
+     Conversion Between Celsius and Fahrenheit 
+     -->
+
+   <form>
+    <h2>
+        Temperature Conversion
+    </h2>
+   <input id="numi" type="number"><br>   <!--  placeholder ❌ Fahrenheit Celsius Kelvin-->
+
+   <input id="in1" type="radio" name="unit">
+   <label for="in1">Celsius ➡️ Kelvin</label><br>
+
+   <input type="radio" name="unit" id="in2">
+   <label for="in2">Fahrenheit ➡️ Kelvin</label><br>
+
+   <input type="radio" name="unit" id="in3">
+   <label for="in3">Celsius ➡️ Fahrenheit</label><br>
+
+   <button type="button" onclick="convert()">Convert</button>
+   <p id="result"> </p> 
+   <!-- *Select in Units -->
+
+   <button  id="rebtn" type="button">Reset</button>
+
+   </form>
+   <script src="temp.js"></script>
+</body>
+</html>
